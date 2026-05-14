@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Node / React
+node_modules/
+dist/
+build/
+.vite/
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+keys/
+*.json
+google-translate-key.json
+
+# Databases / user data
+*.db
+mental.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ML caches and model files
+cache/
+outputs/
+merged/
+gguf/
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# HuggingFace / Ollama / training artifacts
+.huggingface/
+hf_cache/
+wandb/
+runs/
+
+# Reports if you do not want final docx in code repo
+# *.docx
+# *.pdf
